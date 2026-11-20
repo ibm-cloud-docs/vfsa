@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-11-20"
 
 keywords: reloading, os, upgrading, kvm, ha, standalone
 
@@ -30,12 +30,12 @@ The process typically performs the following actions:
 
 The process can take between 2 and 5 hours to complete. Stand-alone gateways are out of service during this period. For vFSA High Availability (HA) gateways, when you reload the OS on one of your servers, the vFSA fails over to another server in the cluster and continues to process data traffic. After the reload completes, the server rejoins the cluster.
 
-For vFSA, the OS reload process cannot be used to update the vFSA version. You must use the FortiGate Fabric Upgrade tool to change the version. Details on downgrading and upgrading the vFSA version can be found in [Upgrading the vFSA](/docs/vfsa?topic=vfsa-upgrading-the-vfsa).
+For vFSA, the OS reload process cannot be used to update the FortiOS version. An OS reload reinstalls the same FortiOS version that is currently running on the vFSA. To change the FortiOS version, first use the FortiGate firmware upgrade tools, as described in [Upgrading the vFSA](/docs/vfsa?topic=vfsa-upgrading-the-vfsa), and then run the OS reload.
 {: important}
 
 For a successful OS Reload on a vFSA, ensure the following:
 
-* IBM Cloud allows only an OS reload of the vFSA with a certified version. Certified versions can be found in [IBM Cloud Virtual FortiGate Security Appliance supported versions](/docs/vfsa?topic=vfsa-vfsa-versions). When you run an OS reload readiness check, the version running on the vFSA is detected and stored. If this detected version matches a version in the supported version's list, then the OS Reload action can be run. If the node fails the readiness check with a host connectivity issue (blocking the OS reload from proceeding), open a case with IBM Support to override the readiness check to allow the process to proceed.
+* IBM Cloud allows only an OS reload of the vFSA with a certified version. Certified versions can be found in [IBM Cloud Virtual FortiGate Security Appliance supported versions](/docs/vfsa?topic=vfsa-vfsa-versions). When you run an OS reload readiness check, the FortiOS version that is running on the vFSA is detected and stored. Before you start an OS reload, the FortiGate must be running a FortiOS version that is qualified for the target Ubuntu release. If the detected version is qualified for the target Ubuntu release in the supported versions list, then the OS reload action can be run. Only the detected version is available as an option in the **OS Reload** screen. For example, assume that the vFSA is running FortiOS 7.6.4 and the supported versions list also includes 7.6.6. Only 7.6.4 is available for the OS reload. To reload with 7.6.6, first upgrade the vFSA to 7.6.6 by using the FortiGate firmware upgrade tools, and then run the OS reload. If the node fails the readiness check with a host connectivity issue (blocking the OS reload from proceeding), open a case with IBM Support to override the readiness check to allow the process to proceed..
 
 * Do not modify the vFSA configuration during the OS reload operation. For example, automated software agents attempting to modify one or both vFSA nodes. Configurations changes like these can corrupt the OS reload.
 
