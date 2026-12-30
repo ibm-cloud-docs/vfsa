@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-30"
 
 keywords: reloading, os, upgrading, kvm, ha, standalone
 
@@ -12,7 +12,7 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Upgrading the vFSA
+# Upgrading FortiOS and Ubuntu hypervisor on IBM Cloud Virtual FortiGate Security Appliance
 {: #upgrading-the-vfsa}
 
 Learn how to update the FortiOS firmware and Ubuntu hypervisor on your {{site.data.keyword.vfsa_full}}, including version requirements, supported maintenance methods, and important upgrade considerations.

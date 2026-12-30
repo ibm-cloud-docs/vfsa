@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-30"
 
 keywords: bypass, bypassing, firewall, rules, enable, enabling, raci, shared responsibilities, customer responsibilities, IBM responsibilities, vFSA
 
@@ -12,14 +12,16 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Roles and responsibilities for IBM Cloud gateways and firewalls
+# Understanding shared responsibilities for IBM Cloud gateways and firewalls
 {: #ga-raci}
+
+Learn about the shared responsibilities between you and IBM when using {{site.data.keyword.cloud}} gateways and firewalls, including monitoring, maintenance, and security.
+{: shortdesc}
 
 ## Overview of shared responsibilities
 {: #ga-raci-overview}
 
-IBM Cloud provides several [Gateway Appliances](/docs/gateway-appliance?topic=gateway-appliance-getting-started-ga) and [firewall offerings](/docs/fortigate-10g?topic=fortigate-10g-exploring-firewalls). These offerings are not managed services. As a result, it's important that you understand the shared responsibilities between the client (or their managed services provider) and IBM when you use these services. The following sections detail these responsibilities by using the following guidelines.
-{: shortdesc}
+IBM Cloud provides several [Gateway Appliances](/docs/gateway-appliance?topic=gateway-appliance-getting-started-ga) and [firewall offerings](/docs/fortigate-10g?topic=fortigate-10g-exploring-firewalls). These offerings are not managed services. As a result, it is important that you understand the shared responsibilities between the client (or their managed services provider) and IBM when you use these services. The following sections detail these responsibilities by using the following guidelines.
 
 Responsible (R)
 : Has the duty and the obligation to do the work. Also, has a duty to exercise independent judgement to raise appropriate issues.

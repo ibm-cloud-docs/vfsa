@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-01-22"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: reloading, os, upgrading, kvm, ha, standalone
 
@@ -12,12 +12,12 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Rebuilding a High Availability (HA) vFSA cluster
+# Rebuilding a High Availability (HA) IBM Cloud Virtual FortiGate Security Appliance cluster
 {: #rebuilding-an-ha-cluster}
 {: help}
 {: support}
 
-You can rebuild a High Availability (HA) {{site.data.keyword.vfsa_full}} cluster by using the information here.
+Learn how to rebuild a High Availability (HA) {{site.data.keyword.vfsa_full}} cluster, including requirements, prerequisites, and step-by-step instructions.
 {: shortdesc}
 
 Rebuilding an HA vFSA cluster is a destructive procedure, and should be used only in a few specific scenarios. Consult your IBM Support representative before you begin this procedure.

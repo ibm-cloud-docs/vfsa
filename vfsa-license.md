@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-08-25"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: license, viewing, changing
 
@@ -12,8 +12,11 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Viewing and changing vFSA licenses
+# Viewing and changing vFSA licenses on IBM Cloud
 {: #vfsa-licenses}
+
+Learn how to view and change your {{site.data.keyword.vfsa_full}} licenses in the {{site.data.keyword.cloud}} console, including available license types and update steps.
+{: shortdesc}
 
 The vFSA has three available licenses:
 

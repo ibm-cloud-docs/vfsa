@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-01-22"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: nat, working, gateways, nodes
 
@@ -12,12 +12,12 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Working with sNAT
+# Configuring sNAT on IBM Cloud Virtual FortiGate Security Appliance
 {: #working-with-snat}
 {: help}
 {: support}
 
-This topic provides a sample configuration for sNAT on a vFSA appliance. With this configuration, a private node that is routed behind the gateway can communicate with the outside world.
+Learn how to configure Source NAT (sNAT) on {{site.data.keyword.vfsa_full}} to enable private nodes routed behind the gateway to communicate with the outside world.
 {: shortdesc}
 
 ![Sample topology](images/Sample-Topology-SNAT.png "Sample topology"){: caption="Sample topology" caption-side="bottom"}

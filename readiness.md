@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-01-22"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: checking, readiness
 
@@ -12,8 +12,11 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Readiness checks
+# Performing readiness checks on IBM Cloud Virtual FortiGate Security Appliance
 {: #vfsa-readiness}
+
+Verify the readiness of your {{site.data.keyword.vfsa_full}} for gateway actions such as OS reloads and license upgrades by running readiness checks in the {{site.data.keyword.cloud}} console.
+{: shortdesc}
 
 A readiness check verifies the ability of your {{site.data.keyword.vfsa_full}} to perform certain gateway actions, including:
 

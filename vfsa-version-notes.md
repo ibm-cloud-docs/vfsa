@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-30"
 
 keywords: version, base version, release notes, juniper
 
@@ -15,8 +15,10 @@ subcollection: vfsa
 # IBM Cloud Virtual FortiGate Security Appliance supported versions
 {: #vfsa-versions}
 
-This document lists the supported vFSA versions that you can currently provision and are available at time of order. To help keep your system secure, you must update to the latest available version from Fortinet after provisioning. IBM Cloud Support and Fortinet support the latest FortiGate vFSA software versions, even if these versions are not available during the initial provisioning process.
+Discover the supported versions of {{site.data.keyword.vfsa_full}} that you can provision in {{site.data.keyword.cloud}}, and learn how to keep your system secure with the latest software updates.
 {: shortdesc}
+
+This document lists the supported vFSA versions that you can currently provision and are available at time of order. To help keep your system secure, you must update to the latest available version from Fortinet after provisioning. IBM Cloud Support and Fortinet support the latest FortiGate vFSA software versions, even if these versions are not available during the initial provisioning process.
 
 You can click on the **Version information** link for each entry to get more details about that version.
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-20"
+lastupdated: "2026-12-30"
 
 keywords: reloading, os, upgrading, kvm, ha, standalone
 
@@ -12,12 +12,12 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Reloading the OS for {{site.data.keyword.vfsa_short}}
+# Reloading the OS on IBM Cloud Virtual FortiGate Security Appliance
 {: #reloading-the-os}
 {: help}
 {: support}
 
-The OS reload process is used to rebuild an {{site.data.keyword.vfsa_full}} (vFSA) server. This might be necessary in the case of a disk failure, bad configuration of the vFSA node requiring a rebuild, chassis swap, or any other event that requires a rebuild of the server.
+Learn how to reload the operating system on {{site.data.keyword.vfsa_full}} (vFSA) to rebuild the server in case of disk failure, bad configuration, or chassis swap.
 {: shortdesc}
 
 The process typically performs the following actions:

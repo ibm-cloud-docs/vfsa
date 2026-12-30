@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-08-02"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: vfsa, access
 
@@ -12,10 +12,10 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Accessing your Virtual FortiGate Security Appliance
+# Accessing your Virtual FortiGate Security Appliance on IBM Cloud
 {: #vfsa-accessing}
 
-The public interfaces of the Ubuntu OS/hypervisor and the vFSA do not allow SSH access. Additionally, the vFSA web GUI is blocked on public by default. You can use several different approaches to access these devices.
+Learn how to access your {{site.data.keyword.vfsa_full}} on {{site.data.keyword.cloud}} through private interfaces, VPN, or bastion hosts, and understand default interface security.
 {: shortdesc}
 
 ## Private Interfaces

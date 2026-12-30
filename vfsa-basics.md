@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-03-14"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: working, routing, static, default, creating, ospf, bgp
 
@@ -12,10 +12,10 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Performing other vFSA tasks
+# Configuring and managing your IBM Cloud Virtual FortiGate Security Appliance
 {: #performing-ibm-cloud-fortinet-vfsa-basics}
 
-You can configure and maintain your {{site.data.keyword.vfsa_full}} (vFSA) in various ways, including using SSH to connect directly to the vFSA VM, logging in to the vFSA web management GUI, or by using SSH to connect to the Ubuntu hypervisor and then initiating a KVM console session to the vFSA VM. 
+Learn how to configure and maintain your {{site.data.keyword.vfsa_full}} (vFSA) by using SSH, the web management GUI, and Fortinet management tools.
 {: shortdesc}
 
 You can also configure and manage multiple FortiGates at the same time using the [FortiManager](https://www.fortinet.com/products/management/fortimanager) appliance (virtual or hardware) or with other automation and orchestration tools, such as Ansible, that use the Fortinet API.

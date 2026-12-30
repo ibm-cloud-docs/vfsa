@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-10-10"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: firewalls, working, policy, policies, rules, zones, standalone, ha
 
@@ -12,10 +12,10 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Working with firewalls
+# Configuring firewall policies on IBM Cloud Virtual FortiGate Security Appliance
 {: #working-with-firewalls}
 
-The {{site.data.keyword.vfsa_full}} uses firewall policies to control what network traffic can flow through the firewall. The parameters of the network traffic are matched against the configured policies. If a match is not found the traffic is denied.
+Learn how to control network traffic with firewall policies on {{site.data.keyword.vfsa_full}}, including default policies and VLAN firewall configuration to accept or deny traffic.
 {: shortdesc}
 
 Fortinet provides an [overview (https://docs.fortinet.com/document/fortigate/7.4.3/administration-guide/656084/firewall-policy) of firewall policies, as well as information on how to configure them through the GUI and CLI.
