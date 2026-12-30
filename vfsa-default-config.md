@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-03-14"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: working, routing, static, default, creating, ospf, bgp
 
@@ -12,13 +12,15 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding the vFSA default configuration
+# Understanding the default configuration for IBM Cloud Virtual FortiGate Security Appliance
 {: #understanding-the-vfsa-default-configuration}
+
+Learn about the default configuration of {{site.data.keyword.vfsa_full}} devices, including network interfaces, predefined address groups, and security settings.
+{: shortdesc}
 
 The Ubuntu hypervisor running KVM uses SR-IOV network interfaces to optimize network performance. These interfaces are connected directly to the vFSA interfaces discussed below, except where noted.
 
-{{site.data.keyword.vfsa_full}} devices come with following default configuration:
-{: shortdesc}
+{{site.data.keyword.vfsa_full}} devices come with the following default configuration:
 
 * SSH and Ping are permitted on both vFSA public and private gateway IP addresses.
 * FortiGate Web Console (GUI) is permitted on HTTPS port 443 for both public and private gateway IP addresses.

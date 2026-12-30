@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-30"
 
 keywords: migration, fsa, vfsa, fortigate, firewall, gateway, cutover, vlan
 
@@ -14,11 +14,11 @@ account-plan: paid
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrate from FortiGate Security Appliance 10G to vFSA
+# Migrating Classic IaaS workloads from FortiGate Security Appliance 10G to vFSA
 {: #fsa-to-vfsa-migration}
 {: toc-content-type="tutorial"}
 
-In this tutorial, you learn how to migrate Classic IaaS workloads from a FortiGate Security Appliance (FSA) 10G to an IBM Cloud Virtual FortiGate Security Appliance (vFSA). You build the vFSA in parallel, move each VLAN during a change window, and keep rollback ready.
+In this tutorial, you learn how to migrate Classic IaaS workloads from a FortiGate Security Appliance (FSA) 10G to an {{site.data.keyword.vfsa_full}} (vFSA) with minimal disruption by building the vFSA in parallel, moving each VLAN during a change window, and keeping rollback ready.
 {: shortdesc}
 
 This is not an in-place conversion. Each VLAN must be routed away from the FSA and then routed through the vFSA during the change window. Configure and validate the vFSA in parallel before any production traffic is moved.

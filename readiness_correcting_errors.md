@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-01-22"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: readiness errors
 
@@ -12,10 +12,10 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Correcting readiness errors and warnings
+# Correcting readiness errors and warnings on IBM Cloud Virtual FortiGate Security Appliance
 {: #correcting-readiness-errors}
 
-Readiness errors and warnings can inhibit your ability to successfully complete a readiness check. This topic provides information on correcting different types of errors and warnings.
+Learn how to correct readiness errors and warnings that prevent successful readiness checks on {{site.data.keyword.vfsa_full}}, including host and gateway SSH connectivity issues and configuration errors.
 {: shortdesc}
 
 ## Correcting connectivity errors

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-08-22"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: ordering, gateway, appliance, vfsa, license
 
@@ -15,7 +15,7 @@ subcollection: vfsa
 # Getting started with IBM Cloud Virtual FortiGate Security Appliance
 {: #getting-started-vfsa}
 
-{{site.data.keyword.vfsa_full}} allows you to route private and public network traffic selectively, through a full-featured, enterprise-level firewall that is powered by [FortiOS](https://www.fortinet.com/products/fortigate/fortios) software features and [FortiGuard AI-powered Security Services](https://www.fortinet.com/solutions/enterprise-midsize-business/security-as-a-service/fortiguard-subscriptions).
+Learn how to route private and public network traffic selectively through a full-featured, enterprise-level firewall with {{site.data.keyword.vfsa_full}}, powered by [FortiOS](https://www.fortinet.com/products/fortigate/fortios) and [FortiGuard AI-powered Security Services](https://www.fortinet.com/solutions/enterprise-midsize-business/security-as-a-service/fortiguard-subscriptions).
 {: shortdesc}
 
 These features include:

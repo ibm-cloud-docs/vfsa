@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-30"
 
 keywords: VLANs, subnets, vFSA, configure
 
@@ -12,10 +12,13 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring your VLAN interfaces and subnets
+# Configuring VLAN interfaces and subnets on IBM Cloud
 {: #configure-vlan-subnets}
 
-Before setting a VLAN to "route-through" on the vFSA as described in [Managing VLANs with a gateway appliance](/docs/virtual-router-appliance?topic=virtual-router-appliance-managing-vlans-and-gateway-appliances), you must first configure the VLAN interfaces and subnet gateways on the FortiGate itself. This process is required for every VLAN that you want to route through the vFSA. Every VLAN has at least one subnet on the VLAN. For each subnet on the VLAN, you also need to configure the subnet gateway IP on the VLAN interface on the FortiGate.
+Learn how to configure VLAN interfaces and subnet gateways on {{site.data.keyword.cloud}} for {{site.data.keyword.vfsa_short}}, including prerequisites and High Availability (HA) cluster setup before setting a VLAN to route-through.
+{: shortdesc}
+
+Before setting a VLAN to route-through on the vFSA as described in [Managing VLANs with a gateway appliance](/docs/virtual-router-appliance?topic=virtual-router-appliance-managing-vlans-and-gateway-appliances), you must first configure the VLAN interfaces and subnet gateways on the FortiGate itself. This process is required for every VLAN that you want to route through the vFSA. Every VLAN has at least one subnet on the VLAN. For each subnet on the VLAN, you also need to configure the subnet gateway IP on the VLAN interface on the FortiGate.
 
 ## Prerequisites
 {: #prerequisites}

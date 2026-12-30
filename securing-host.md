@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2018, 2023
-lastupdated: "2023-12-20"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: secure, securing, host, os, ubuntu, ufw, iptables, firewall, juniper
 
@@ -12,12 +12,12 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Securing the host operating system
+# Securing the host operating system for IBM Cloud Virtual FortiGate Security Appliance
 {: #securing-host-operating-system}
 {: help}
 {: support}
 
-The {{site.data.keyword.vfsa_full}} runs as a virtual machine on a bare-metal server that is installed with Ubuntu and KVM. To secure the host OS, ensure that no other critical services are hosted on the same OS.
+Learn how to secure the host operating system for {{site.data.keyword.vfsa_full}}, including SSH access management and Ubuntu firewall rules for a safe deployment.
 {: shortdesc}
 
 ## SSH access

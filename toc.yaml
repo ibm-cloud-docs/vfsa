@@ -13,11 +13,15 @@ toc:
   - navgroup:
       id: learn
       topics:
-      - getting-started.md
-      - about.md
-      - vfsa-vulnerabilities.md
+      - topic: getting-started.md
+        navtitle: Getting started
+      - topic: about.md
+        navtitle: About vFSA
+      - topic: vfsa-vulnerabilities.md
+        navtitle: Managing firmware updates and patches
       - include: ../fortigate-10g/explore-firewalls.md
-      - ga-raci.md
+      - topic: ga-raci.md
+        navtitle: Roles and responsibilities
       - include: ../gateway-appliance/managing-permissions-and-device-access.md
       - topicgroup:
           label: Related links
@@ -25,52 +29,70 @@ toc:
           - link:
               label: "What is network security?"
               href: https://www.ibm.com/think/topics/networking
-      - release-notes.md
+      - topic: release-notes.md
+        navtitle: Release notes
   - navgroup:
       id: tutorial
       topics:
-      - fsa-to-vfsa-migration.md
+      - topic: fsa-to-vfsa-migration.md
+        navtitle: Migrating from FSA 10G to vFSA
   - navgroup:
       id: howto
       topics:
       - topicgroup:
           label: Performing vFSA basics
           topics:
-          - vfsa-access.md
+          - topic: vfsa-access.md
+            navtitle: Accessing your vFSA
           - include: ../gateway-appliance/access-gateway-appliances.md
           - include: ../gateway-appliance/access-gateway-details.md
           - include: ../gateway-appliance/rename-gateway.md
           - include: ../gateway-appliance/cancel-gateway.md
-          - vfsa-basics.md
-          - configure-vlan-subnets.md
+          - topic: vfsa-basics.md
+            navtitle: Configuring and managing vFSA
+          - topic: configure-vlan-subnets.md
+            navtitle: Configuring VLAN interfaces and subnets
       - topicgroup:
           label: Checking vFSA readiness
           topics:
-          - readiness.md
-          - readiness_errors.md
-          - readiness_correcting_errors.md
+          - topic: readiness.md
+            navtitle: Performing readiness checks
+          - topic: readiness_errors.md
+            navtitle: Understanding readiness errors and warnings
+          - topic: readiness_correcting_errors.md
+            navtitle: Correcting readiness errors and warnings
       - include: ../gateway-appliance/manage-vlans.md
       - topicgroup:
           label: Working with the vFSA default configuration
           topics:
-          - vfsa-default-config.md
-          - vfsa-import-and-export-config.md
+          - topic: vfsa-default-config.md
+            navtitle: Understanding default configuration
+          - topic: vfsa-import-and-export-config.md
+            navtitle: Importing and exporting configurations
       - topicgroup:
           label: Performing vFSA advanced tasks
           topics:
-          - firewalls.md
-          - nat.md
-          - securing-host.md
-      - vfsa-upgrade.md
-      - vfsa-license.md
+          - topic: firewalls.md
+            navtitle: Configuring firewall policies
+          - topic: nat.md
+            navtitle: Configuring a route-based VPN
+          - topic: securing-host.md
+            navtitle: Securing the host OS
+      - topic: vfsa-upgrade.md
+        navtitle: Upgrading vFSA and hypervisor
+      - topic: vfsa-license.md
+        navtitle: Viewing and changing licenses
       - topic: os-reload.md
         navtitle: Reloading the OS
-      - rebuild-cluster.md
+      - topic: rebuild-cluster.md
+        navtitle: Rebuilding an HA cluster
   - navgroup:
       id: reference
       topics:
-      - vfsa-version-notes.md
+      - topic: vfsa-version-notes.md
+        navtitle: Supported versions
   - navgroup:
       id: help
       topics:
-      - known-limitations.md
+      - topic: known-limitations.md
+        navtitle: Known limitations

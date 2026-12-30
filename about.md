@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-03-14"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords: about, overview, details, firewall, vpn, nat, routing, vlan
 
@@ -12,10 +12,10 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About IBM Cloud Virtual FortiGate Security Appliance
+# IBM Cloud Virtual FortiGate Security Appliance overview and features
 {: #about-ibm-cloud-vfsa}
 
-The {{site.data.keyword.vfsa_full}} (vFSA) is deployed by using the {{site.data.keyword.cloud}} Gateway Appliance and Bare Metal Servers offerings. The Bare Metal servers are provisioned with the standard Ubuntu image and then customized with an SR-IOV-enabled KVM virtual machine (VM) running the FortiGate VM image. 
+Learn about {{site.data.keyword.vfsa_full}} (vFSA), its deployment using {{site.data.keyword.cloud}} Gateway Appliance and Bare Metal Servers, and its security features. The Bare Metal servers are provisioned with the standard Ubuntu image and customized with an SR-IOV-enabled KVM virtual machine (VM) running the FortiGate VM image.
 {: shortdesc}
 
 This offering provides the availability, dedicated power, and disaster recovery from in-house Bare Metal servers, while also providing the capabilities of FortiOS and FortiGates. The VM and its hardware are sized to be able to handle and protect many inside public and private VLANs and the servers and services running on them. The appliance comes with dual aggregated private and public network interfaces. You can manage and customize vFSA features to fit your requirements. This includes maintaining the correct versions of Ubuntu OS and hypervisor, while ensuring that they are locked down and monitored for hardware failure. This also includes the configuration of VLANs, subnets, required security policies, and security profiles to fit your security needs.

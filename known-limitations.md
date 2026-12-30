@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-01-22"
+  years: 2026
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Known limitations for {{site.data.keyword.vfsa_full}}
+# Limitations of IBM Cloud Virtual FortiGate Security Appliance
 {: #known-limitations-for-ibm-cloud-vfsa}
 
-There are some limitations to be aware of when you use {{site.data.keyword.vfsa_full}}.
+Understand the known limitations when using {{site.data.keyword.vfsa_full}}, including upgrade and downgrade restrictions, licensing requirements, and supported versions.
 {: shortdesc}
 
 * Upgrading from stand-alone mode to High Availability is not supported.

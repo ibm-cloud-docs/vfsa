@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-30"
 
 keywords: checking, readiness, errors
 
@@ -12,10 +12,13 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding readiness errors and warnings
+# Understanding readiness errors and warnings on IBM Cloud Virtual FortiGate Security Appliance
 {: #readiness-errors}
 
-Readiness check warnings and errors can occur for any of the three readiness checks: OS reload, license upgrade, or version upgrade. The following list provides information on these error and warning codes.
+Understand readiness check warnings and errors for OS reload and license upgrade actions on {{site.data.keyword.vfsa_full}}, and review the list of error and warning codes.
+{: shortdesc}
+
+Readiness check warnings and errors can occur for any of the readiness checks: OS reload or license upgrade. The following list provides information on these error and warning codes.
 
 ## Error 1000
 {: #error-1000}

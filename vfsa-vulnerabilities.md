@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-30"
 
 keywords: vulnerability, vulnerability management, patching, PSIRT, security advisory, FortiOS update, firmware update, Ubuntu security updates, shared responsibilities
 
@@ -12,11 +12,13 @@ subcollection: vfsa
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing firmware updates and vulnerability patches
+# Managing firmware updates and vulnerability patches for IBM Cloud Virtual FortiGate Security Appliance
 {: #managing-vulnerabilities}
 
-Keeping abreast of Fortinet and Ubuntu security advisories and applying updates in a timely manner is your responsibility. {{site.data.keyword.cloud}} provisions the {{site.data.keyword.vfsa_full}}, provides support, and sends notifications about critical Fortinet security issues, but does not apply FortiOS, Ubuntu, or other software updates to your vFSA on your behalf.
+Learn about your responsibilities for managing firmware updates and vulnerability patches for {{site.data.keyword.vfsa_full}}, including FortiOS firmware and Ubuntu security advisories.
 {: shortdesc}
+
+Keeping abreast of Fortinet and Ubuntu security advisories and applying updates in a timely manner is your responsibility. {{site.data.keyword.cloud}} provisions the {{site.data.keyword.vfsa_full}}, provides support, and sends notifications about critical Fortinet security issues, but does not apply FortiOS, Ubuntu, or other software updates to your vFSA on your behalf.
 
 The {{site.data.keyword.vfsa_full}} is not a managed service. After provisioning, you (or your managed services provider) are responsible for vulnerability management of both software components of the vFSA:
 
