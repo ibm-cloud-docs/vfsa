@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2026
-lastupdated: "2026-12-30"
+  years: 2027
+lastupdated: "2027-01-01"
 
 keywords: reloading, os, upgrading, kvm, ha, standalone
 
@@ -55,7 +55,7 @@ To update FortiOS from the FortiGate web interface, go to **System > Firmware & 
 
 Before changing FortiOS versions, create a backup of the current configuration. Downgrading FortiOS can introduce configuration compatibility issues because configuration that is created by a newer FortiOS release might not be supported by an older release. For more information, see the [FortiGate firmware upgrade documentation](https://docs.fortinet.com/document/FortiGate/7.4.1/administration-guide/596131/upgrading-individual-device-firmware){: external}.
 
-If a `No valid upgrade path` error is displayed during a FortiOS upgrade, see [Troubleshooting Tip: No valid upgrade path error when upgrading the FortiGate firmware](https://community.fortinet.com/fortigate-3/troubleshooting-tip-no-valid-upgrade-path-error-when-upgrading-the-fortigate-firmware-219824){: external}.
+If a `No valid upgrade path` error is displayed during a FortiOS upgrade, see [Troubleshooting Tip: No valid upgrade path error when upgrading the FortiGate firmware](https://community.fortinet.com/fortigate-3/no-valid-upgrade-path-error-when-upgrading-the-fortigate-firmware-219824){: external}.
 {: tip}
 
 ## Updating the Ubuntu hypervisor
